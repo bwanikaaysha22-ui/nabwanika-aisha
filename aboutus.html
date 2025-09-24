@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>About Us — Flipside bookstore</title>
+<style>
+  :root{
+    --bg:#f6f7f9;
+    --card:#fff;
+    --muted:#6b7280;
+    --accent:#1f6feb;
+    --accent-2:#0b5ed7;
+    --border:#e5e9f0;
+    --radius:14px;
+    --shadow:0 8px 22px rgba(28,34,44,0.06);
+    --max-width:1100px;
+    font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Helvetica Neue,Arial;
+  }
+
+  body{margin:0;background:var(--bg);color:#111827;line-height:1.55}
+
+  .wrap{max-width:var(--max-width);margin:0 auto;padding:24px}
+
+  header{display:flex;justify-content:space-between;align-items:center;margin-bottom:28px}
+  .brand{display:flex;align-items:center;gap:10px}
+  .logo{width:46px;height:46px;border-radius:8px;background:#eef2ff;display:grid;place-items:center;
+        color:var(--accent-2);font-weight:700;font-size:18px;box-shadow:var(--shadow)}
+  nav a{margin-left:18px;text-decoration:none;font-size:14px;color:var(--muted)}
+  nav a:hover{color:var(--accent-2)}
+
+  .hero{background:linear-gradient(135deg,#eef2ff,#f9fafb);border-radius:var(--radius);
+        padding:48px 28px;text-align:center;margin-bottom:36px;box-shadow:var(--shadow)}
+  .hero h1{margin:0;font-size:32px;letter-spacing:-0.3px}
+  .hero p{color:var(--muted);font-size:17px;max-width:680px;margin:12px auto 0}
+
+  section{margin-bottom:48px}
+  section h2{font-size:24px;margin:0 0 12px 0}
+  section p{color:#374151;max-width:800px}
+
+  .values{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px;margin-top:20px}
+  .value-card{background:var(--card);border-radius:var(--radius);padding:20px;box-shadow:var(--shadow);
+              border:1px solid var(--border)}
+  .value-card h3{margin:0 0 8px 0;font-size:18px;color:var(--accent-2)}
+  .value-card p{margin:0;font-size:14px;color:var(--muted)}
+
+  .team{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:20px;margin-top:20px}
+  .member{background:var(--card);border-radius:var(--radius);padding:16px;box-shadow:var(--shadow);
+          border:1px solid var(--border);text-align:center}
+  .member img{width:80px;height:80px;border-radius:50%;object-fit:cover;margin-bottom:10px}
+  .member h4{margin:0;font-size:16px}
+  .member span{display:block;font-size:13px;color:var(--muted)}
+
+  footer{margin-top:28px;padding-top:18px;border-top:1px solid #e5e9f0;color:var(--muted);font-size:13px;text-align:center}
+
+  @media(max-width:700px){
+    .hero{padding:32px 20px}
+    .hero h1{font-size:26px}
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">
+        <div class="logo">BF</div>
+        <div>
+          <div style="font-weight:700"> Flipside</div>
+          <div style="font-size:13px;color:var(--muted)">Marketplace for books</div>
+        </div>
+      </div>
+      <nav>
+        <a href="#">Home</a>
+        <a href="#">Browse</a>
+        <a href="#">Sell</a>
+        <a href="#">Contact</a>
+      </nav>
+    </header>
+
+    <div class="hero">
+      <h1>About Us</h1>
+      <p>At Flipside bookstore, we connect millions of readers with independent booksellers around the world. 
+      Our passion for books fuels everything we do — from rare first editions to everyday reads.</p>
+    </div>
+
+    <section>
+      <h2>Our Story</h2>
+      <p>
+        Founded in 2005, Flipside bookstore began as a small online marketplace helping readers discover hard-to-find titles. 
+        Today, we’re proud to host thousands of sellers offering millions of books to readers in over 50 countries. 
+        Our goal is simple: make every book in the world accessible to every reader.
+      </p>
+    </section>
+
+    <section>
+      <h2>Our Mission</h2>
+      <p>
+        We believe that books open doors — to knowledge, to culture, to imagination. 
+        Our mission is to support independent booksellers, preserve literary heritage, and make books more sustainable by extending their lifecycle through secondhand and rare editions.
+      </p>
+    </section>
+
+    <section>
+      <h2>Our Values</h2>
+      <div class="values">
+        <div class="value-card">
+          <h3>Passion for Books</h3>
+          <p>Every decision we make is guided by our love for literature and the reading community.</p>
+        </div>
+        <div class="value-card">
+          <h3>Support Sellers</h3>
+          <p>We empower independent bookshops to reach readers worldwide.</p>
+        </div>
+        <div class="value-card">
+          <h3>Sustainability</h3>
+          <p>We promote the reuse of books, reducing waste and celebrating timeless stories.</p>
+        </div>
+        <div class="value-card">
+          <h3>Trust</h3>
+          <p>We build lasting relationships with readers and sellers through reliable service.</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Meet the Team</h2>
+      <div class="team">
+        <div class="member">
+          <img src="https://via.placeholder.com/80" alt="Team member photo">
+          <h4> Jane Nalukuuma</h4>
+          <span>Founder & CEO</span>
+        </div>
+        <div class="member">
+          <img src="https://via.placeholder.com/80" alt="Team member photo">
+          <h4>David kawuma</h4>
+          <span>Head of Seller Relations</span>
+        </div>
+        
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      © 2025 Flipside — Connecting readers & booksellers worldwide.
+    </footer>
+  </div>
+</body>
+</html>
